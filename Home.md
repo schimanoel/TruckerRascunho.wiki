@@ -42,31 +42,31 @@ O sistema conta com quase 30 tipos diferentes de indústrias e mais de 45 indús
 ## LISTA DE INDÚSTRIAS
 ***Primárias***
 
-• Refinaria Green Palms
+* Refinaria Green Palms
 
-• SA Federal Mint
+* SA Federal Mint
 
-• Whetstone Sucatas
+* Whetstone Sucatas
 
-• The Panopticon Forest Oeste
+* The Panopticon Forest Oeste
 
-• The Panopticon Forest Leste
+* The Panopticon Forest Leste
 
-• Fazenda The Impounder
+* Fazenda The Impounder
 
-• Fazenda The Farm on a Rock
+* Fazenda The Farm on a Rock
 
-• Fazenda Flint Range
+* Fazenda Flint Range
 
-• Granja Beacon Hill
+* Granja Beacon Hill
 
-• Fazenda Easterboard
+* Fazenda Easterboard
 
-• Pomares de Leafy Hollow
+* Pomares de Leafy Hollow
 
-• Fazenda Hilltop
+* Fazenda Hilltop
 
-• Pedreira Fort Carson
+* Pedreira Fort Carson
 
 ***SECUNDÁRIAS***
 
@@ -102,16 +102,28 @@ O sistema conta com quase 30 tipos diferentes de indústrias e mais de 45 indús
 
 * Construção de Doherty
 
-<p align="center">Mapa de todas indústrias primárias, secundárias e terciárias. [MAPA COM TODAS LOCALIZAÇÕES](https://i.imgur.com/FXe1Iai.jpg)</p>
+<p align="center">Mapa de todas indústrias primárias, secundárias e terciárias.![MAPA COM LOCALIZAÇÕES](https://imgur.com/FXe1Iai)</p>
 
 ## PRODUÇÃO
 O funcionamento de cada indústria é bem parecido, o que muda é sua categoria. As indústrias secundárias dependem de um certo produto para conseguir produzir outro. Já as indústria primárias não precisam de nada para produzir algo. A indústria mais complexa de produção é a SA Alimentos Processados que é uma exceção das indústrias secundárias, ela necessita de 5 produtos diferentes para produzir as caixas de comida necessita-se de 10 unidades de cereal para produzir 15 caixas de comida, ou seja, necessita de 10 toneladas para ser produzido 15 caixas de comida.
 
-A produção de novas cargas ocorre a cada uma (1) hora exata no servidor, ou seja, irá acontecer em horas fechadas como 9:00, 12:00, 13:00, 17:00 e etc. Se caso a indústria não conseguir produzir a carga ela não irá consumir a matéria-prima para produção, ela irá apenas consumir quando tiver o suficiente para produzir o que é pedido. A indústria só produz a quantidade de carga por hora exposta no /tpda. E.g. Solarin Autos necessita de 10 unidades (caixas) de Aço para produzir 350 caixas de peças, se tiver as 10 unidades de aço irá produzir, caso tenha apenas 9, não irá produzir, se tiver 20 unidades de aço, ela irá apenas produzir uma vez e retirar apenas 10 unidades de aço.
+A produção de novas cargas ocorre a cada uma (1) hora exata no servidor, ou seja, irá acontecer em horas fechadas como 9:00, 12:00, 13:00, 17:00 e etc. Se caso a indústria não conseguir produzir a carga ela não irá consumir a matéria-prima para produção, ela irá apenas consumir quando tiver o suficiente para produzir o que é pedido. A indústria só produz a quantidade de carga por hora exposta no **/tpda**. Solarin Autos necessita de 10 unidades (caixas) de Aço para produzir 350 caixas de peças, se tiver as 10 unidades de aço irá produzir, caso tenha apenas 9, não irá produzir, se tiver 20 unidades de aço, ela irá apenas produzir uma vez e retirar apenas 10 unidades de aço.
 
 ## CONSUMO
 Cada indústria secundária necessita de alguma matéria prima para produzir algo, dessa forma, ela se torna uma indústria consumidora de alguma carga do sistema. As indústrias terciárias apenas consomem produtos, ela são responsáveis por receber produtos já prontos e consumi-los por hora, ou seja, irá consumir em horas fechadas como 9:00, 12:00, 13:00, 17:00 e etc. As indústrias terciárias não possuem um propósito fixo para o consumo.
  
-EMPRESAS OFICIAIS
-Existem as indústrias terciárias que consomem produtos e não possuem ainda um propósito fixo, porém, agora existem as empresas oficiais que são empresas que são gerenciadas por um algoritmo de solicitação de abastecimento automático e possuem um propósito de consumo, essas empresas nunca serão gerenciadas por players. As empresas oficiais fixas estão listadas logo abaixo.
+## EMPRESAS OFICIAIS
+Existem as indústrias terciárias que consomem produtos e não possuem ainda um propósito fixo, porém, agora existem as empresas oficiais que são empresas que são gerenciadas por um algoritmo de solicitação de abastecimento automático e possuem um propósito de consumo, essas empresas nunca serão gerenciadas por players.
+
+**Exemplo:**
+*Concessionária*
+* Cada veículo comprado será descontada um produto.
+* Cada veículo vendido para a concessionária será adicionado um produto.
+* Localizada abaixo do complexo de viadutos em Commerce.
+
+## Empresas Property Team
+As empresas que estiverem sendo gerenciadas pela Property Team estarão com um algoritmo de solicitação de abastecimento automático parecido com o das empresas oficiais. Essas empresas tem como dono na mensagem ao passar no ícone "ESTADO DE SAN ANDREAS".
+
+<p align="center">Diagrama Trucker</p>
+<p align="center"><img src="https://i.imgur.com/r2G7nC0.png" width="500" height="1117"></p>
 
