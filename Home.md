@@ -1,4 +1,4 @@
-# Trucker
+# Trucker System
 * [Introdução](https://github.com/schimanoel/TruckerRascunho/wiki#introdu%C3%A7%C3%A3o)
 * [Indútrias](https://github.com/schimanoel/TruckerRascunho/wiki#ind%C3%BAstrias)
   * [Lista de Indústrias](https://github.com/schimanoel/TruckerRascunho/wiki#lista-de-ind%C3%BAstrias)
