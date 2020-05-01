@@ -4,7 +4,7 @@
   * [Lista de Indústrias](https://github.com/schimanoel/TruckerRascunho/wiki#lista-de-ind%C3%BAstrias)
   * [Produção](https://github.com/schimanoel/TruckerRascunho/wiki#produ%C3%A7%C3%A3o)
   * [Consumo](https://github.com/schimanoel/TruckerRascunho/wiki#consumo)
-  * [Digrama](https://github.com/schimanoel/TruckerRascunho/wiki#diagrama)
+  * [Diagrama](https://github.com/schimanoel/TruckerRascunho/wiki#diagrama)
 * [Empresas Oficiais](https://github.com/schimanoel/TruckerRascunho/wiki#empresas-oficiais)
 * [Cargas](https://github.com/schimanoel/TruckerRascunho/wiki#cargas)
   * [Carnes](https://github.com/schimanoel/TruckerRascunho/wiki#carnes)
@@ -37,7 +37,7 @@
   * [/tpda](https://github.com/schimanoel/TruckerRascunho/wiki#tpda)
   * [/trailer](https://github.com/schimanoel/TruckerRascunho/wiki#trailer-desengatarluzescarga)
   * [/precocarga](https://github.com/schimanoel/TruckerRascunho/wiki#precocarga-pre%C3%A7o-tipo-quantidade-de-caixasgal%C3%B5es)
-* [Dicas de Roleplay](https://github.com/schimanoel/TruckerRascunho/wiki#dicas-de-roleplay-trucker)
+* [Dicas de Roleplay Trucker](https://github.com/schimanoel/TruckerRascunho/wiki#dicas-de-roleplay-trucker)
 * [Empresas e Sindicatos](https://github.com/schimanoel/TruckerRascunho/wiki#empresas-e-sindicatos)
 <p align="center"><img src="https://i.imgur.com/LLJcSJx.png width="500" height="220"></p>
 
