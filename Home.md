@@ -102,7 +102,7 @@ O sistema conta com quase 30 tipos diferentes de indústrias e mais de 45 indús
 
 * Construção de Doherty
 
-<p align="center">Mapa de todas indústrias primárias, secundárias e terciárias.https://i.imgur.com/FXe1Iai.jpg</p>
+<p align="center">Mapa de todas indústrias primárias, secundárias e terciárias. (https://i.imgur.com/FXe1Iai.jpg)</p>
 
 ## PRODUÇÃO
 O funcionamento de cada indústria é bem parecido, o que muda é sua categoria. As indústrias secundárias dependem de um certo produto para conseguir produzir outro. Já as indústria primárias não precisam de nada para produzir algo. A indústria mais complexa de produção é a SA Alimentos Processados que é uma exceção das indústrias secundárias, ela necessita de 5 produtos diferentes para produzir as caixas de comida necessita-se de 10 unidades de cereal para produzir 15 caixas de comida, ou seja, necessita de 10 toneladas para ser produzido 15 caixas de comida.
