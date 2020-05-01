@@ -19,14 +19,6 @@ Os caminhoneiros são responsáveis pelo abastecimento de todas as empresas (que
 
 **Lembre-se:** Utilizar do sistema para ficar horas farmando dinheiro, sem objetivo nenhum e sem o intuito de aprofundar o seu personagem, interagir e, em suma, fazer roleplay, é quebra de regra e acarretará em **banimento** de conta. Não há nada de errado em ser caminhoneiro, mas é importante que você desenvolva o seu personagem e não resuma a sua jogatina a ficar apenas comprando e vendendo mercadorias. Existem diversas maneiras de expandir o seu roleplay, dando o devido valor ao cenário interpretativo.
 
-## Empresas e Sindicatos
-
-<p align="center"><img src="https://i.imgur.com/4UF0DoK.png" width="250" height="246"></p>
-
-No servidor (já existiram e existirão) diversas empresas no setor de transportes, que englobam os caminhoneiros. Devido à necessidade que os donos de negócios têm de abastecerem as suas empresas, esses empreendedores podem assinar contratos de abastecimento com empresas privadas (criadas por outros jogadores). Se a maioria das empresas do setor terciário estiverem pagando um valor baixo pelos produtos procurados, muito provavelmente o motivo seja porque elas já assinaram um contrato com uma dessas empresas de logística e, portanto, não precisam depender de caminhoneiros independentes para o abastecimento. Essas empresas de logística ficam responsáveis por não deixarem as empresas contratantes ficarem sem mercadoria no estoque. Portanto, elas utilizam os caminhoneiros empregados para providenciarem os produtos necessários. Além de ser um caminhoneiro por conta própria (independente), os jogadores também têm a chance de procurar emprego em uma dessas empresas, garantindo uma renda fixa e segurança criando a chance de aprofundar o roleplay civil do personagem. Caso o jogador tenha interesse em ser contratado por uma empresa do setor, ele(a) pode consultar a lista de empresas disponíveis no fórum do Advanced Roleplay e procurar uma companhia que seja do segmento de transporte. Após achar a empresa, entre em contato com os responsáveis (via fórum ou discord) para receber mais instruções sobre como prosseguir com o roleplay. 
-
-Além das empresas, existem os sindicatos que englobam diversos trabalhadores de diferentes segmentos e, entre eles, os caminhoneiros. Os Teamsters, um dos maiores sindicatos dos Estados Unidos, por exemplo, já foram, e são, constantemente, reproduzidos dentro do servidor. Os sindicatos oferecem diferentes vantagens aos seus membros, que podem incluir: canal de segurança privada, veículos reserva, financiamento de caminhões, empréstimos, aposentadoria, plano de saúde e ofertas de contrato. Porém, esses benefícios variam de acordo com o sindicato e a sua gestão. É uma ótima forma de aprofundar o roleplay, assim como é uma oportunidade de interagir com outros jogadores. Lembre-se; no cenário interpretativo, é importante buscar meios de aprofundar o personagem. Empresas e Sindicatos englobam boa parte dos caminhoneiros estadunidenses. Os Teamsters, por exemplo, contam com mais de um milhão e trezentos mil membros, de acordo com o levantamento feito em 2014. É importante que o jogador procure meios de diferenciar o roleplay, fugindo do senso comum.
-
 ## Indústrias
 <p align="center"><img src="https://i.imgur.com/EDQ5Gva.png" width="150" height="365"></p>
 
@@ -36,7 +28,7 @@ As indústrias estão localizadas em várias partes do mapa de San Andreas e sã
 
 O sistema conta com quase 30 tipos diferentes de indústrias e mais de 45 indústrias pelo mapa. Cada indústria possui a função de produzir ou consumir uma determinada carga. As cargas produzidas pelas indústrias podem ser consumidas por indústrias secundárias para produzir outras cargas, terciárias para manter algo ou empresas de jogadores (e.g. 24/7's). Quando pensar em iniciar uma rota de carga você deve pensar como será essa rota, nunca se precipite antes de iniciar uma rota, sempre veja as informações no /tpda.
 
-## Lista de Indústrias
+### Lista de Indústrias
 Primária | Secundária | Terciária
 ------------ | ------------- | -------------
 Refinaria Green Palms |SA Federal Weapon Factory  |Substação Bone County
@@ -55,12 +47,12 @@ Pedreira Fort Carson | |
 
 <p align="center">Mapa de todas indústrias primárias, secundárias e terciárias.![teste](https://imgur.com/FXe1Iai)</p>
 
-## Produção
+### Produção
 O funcionamento de cada indústria é bem parecido, o que muda é sua categoria. As indústrias secundárias dependem de um certo produto para conseguir produzir outro. Já as indústria primárias não precisam de nada para produzir algo. A indústria mais complexa de produção é a SA Alimentos Processados que é uma exceção das indústrias secundárias, ela necessita de 5 produtos diferentes para produzir as caixas de comida necessita-se de 10 unidades de cereal para produzir 15 caixas de comida, ou seja, necessita de 10 toneladas para ser produzido 15 caixas de comida.
 
 A produção de novas cargas ocorre a cada uma (1) hora exata no servidor, ou seja, irá acontecer em horas fechadas como 9:00, 12:00, 13:00, 17:00 e etc. Se caso a indústria não conseguir produzir a carga ela não irá consumir a matéria-prima para produção, ela irá apenas consumir quando tiver o suficiente para produzir o que é pedido. A indústria só produz a quantidade de carga por hora exposta no **/tpda**. Solarin Autos necessita de 10 unidades (caixas) de Aço para produzir 350 caixas de peças, se tiver as 10 unidades de aço irá produzir, caso tenha apenas 9, não irá produzir, se tiver 20 unidades de aço, ela irá apenas produzir uma vez e retirar apenas 10 unidades de aço.
 
-## Consumo
+### Consumo
 Cada indústria secundária necessita de alguma matéria prima para produzir algo, dessa forma, ela se torna uma indústria consumidora de alguma carga do sistema. As indústrias terciárias apenas consomem produtos, ela são responsáveis por receber produtos já prontos e consumi-los por hora, ou seja, irá consumir em horas fechadas como 9:00, 12:00, 13:00, 17:00 e etc. As indústrias terciárias não possuem um propósito fixo para o consumo.
  
 ## Empresas Oficiais
@@ -78,7 +70,7 @@ Existem as indústrias terciárias que consomem produtos e não possuem ainda um
 ## Cargas
 O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-dia pelos usuários. O caminhoneiro deverá conhecer todas elas e como transportá-las para conseguir se dar bem.
 
-***Carnes***
+### Carnes
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
 
 - É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados.
@@ -86,7 +78,7 @@ O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-
 - Pode ser transportada por qualquer veículo que aceite caixas.
 
 
-***Ovos***
+### Ovos
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
 
 * É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados.
@@ -94,7 +86,7 @@ O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-
 * Pode ser transportada por qualquer veículo que aceite caixas.
 
 
-***Frutas***
+### Frutas
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
 
 * É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados.
@@ -102,28 +94,28 @@ O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-
 * Pode ser encontrada nas fazendas a partir de $70 por caixa.
 * Pode ser transportada por qualquer veículo que aceite caixas.
 
-***Cereais***
+### Cereais
 <p align="center"><img src="https://i.imgur.com/ml1gf77.png" width="162" height="177"></p>
 
 * É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados.
 * Pode ser encontrada nas fazendas a partir de $30 por caixa.
 * Pode ser transportada apenas em Flatbed ou em Article Trailer 2.
 
-***Malte***
+### Malte
 <p align="center"><img src="https://i.imgur.com/ml1gf77.png" width="162" height="177"></p>
 
 * É utilizada na fabricação de bebidas na FleischBerg Cervejaria.
 * Pode ser encontrada na Las Payasadas Malteria por $230 a tonelada.
 * Pode ser transportada apenas em Flatbed ou em Article Trailer 2.
 
-***Leite***
+### Leite
 <p align="center"><img src="https://i.imgur.com/ml1gf77.png" width="162" height="177"></p>
 
 * É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados.
 * Pode ser encontrada nas fazendas a partir de $30 a cada 100 galões.
 * Pode ser transportada apenas em veículos com trailer de líquidos. (Petrol Tank)
 
-***Algodão***
+###  Algodão
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
 
 * É utilizada na fabricação de roupas na Doherty Têxtil.
@@ -131,21 +123,21 @@ O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-
 * Pode ser transportada por qualquer veículo que aceite caixas.
 
 
-***Madeira***
+### Madeira
 <p align="center"><img src="https://i.imgur.com/2lC27O2.png" width="162" height="177"></p>
 
 * É utilizada na fabricação de mobílias na Serraria de Angel Pine.
 * Pode ser encontrada na fazenda ao oeste de Blueberry.
 * Pode ser transportada apenas em um DFT-30.
 
-***Sucata***
+### Sucata
 <p align="center"><img src="https://i.imgur.com/gZBikVq.png" width="162" height="177"></p>
 
 * É utilizada na fabricação de aço na Siderurgica de San Andreas.
 * Pode ser encontrada na Whetstone Sucatas a partir de $80 por sucata de carro.
 * Pode ser transportada apenas em veículo Flatbed.
 
-***Aço***
+### Aço
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
 
 * É utilizada na fabricação de eletrônicos na Shafted Appliances.
@@ -156,21 +148,21 @@ O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-
 * Pode ser encontrada na Whetstone Sucatas a partir de $80 por sucata de carro.
 * Pode ser transportada apenas em veículo Flatbed.
 
-***Comida***
+### Comida
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
 
 * É uma carga utilizada nas empresas que vendem comidas. (e.g. Fast Foods)
 * Pode ser encontrada na SA Alimentos Processados a partir de $190 por caixa.
 * Pode ser transportada por qualquer veículo que aceite caixas.
 
-***Roupas***
+### Roupas
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
 
 * É uma carga utilizada nas empresas que vendem roupas.
 * Pode ser encontrada na Doherty Têxtil a partir de $210 por caixa.
 * Pode ser transportada por qualquer veículo que aceite caixas.
 
-***Armas***
+### Armas
 <p align="center"><img src="https://i.imgur.com/MLhEqcM.png" width="162" height="177"></p>
 
 * É uma carga utilizada nas empresas que vendem armas. (e.g. Ammunation)
@@ -178,7 +170,7 @@ O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-
 * Pode ser transportada apenas por Securicar.
 * A caixa desta carga é diferente das outras, é uma caixa metálica grande.
 
-***Moedas***
+### Moedas
 <p align="center"><img src="https://i.imgur.com/MLhEqcM.png" width="162" height="177"></p>
 
 * É uma carga utilizada para o abastecimento dos bancos. (e.g. Los Santos Bank)
@@ -186,49 +178,49 @@ O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-
 * Pode ser transportada apenas por Securicar.
 * A caixa desta carga é diferente das outras, é uma caixa metálica grande.
 
-***Bebidas***
+### Bebidas
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
 
 * É uma carga utilizada nas empresas que vendem bebidas. (e.g. Boates)
 * Pode ser encontrada na Destilaria de Fort Carson a partir de $210 por caixa.
 * Pode ser transportada por qualquer veículo que aceite caixas.
 
-***Transformadores***
+### Transformadores
 <p align="center"><img src="https://i.imgur.com/aBqaasI.png" width="162" height="177"></p>
 
 * É uma carga utilizada para o abastecimento na Subestação Bone County e Usina Sherman Dam.
 * Pode ser encontrada na Shafted Appliances a partir de $1,000 a unidade.
 * Pode ser transportada apenas em um DFT-30.
 
-***Veículos***
+### Veículos
 <p align="center"><img src="https://i.imgur.com/gZBikVq.png" width="162" height="177"></p>
 
 * É uma carga utilizada na concessionária.
 * Pode ser encontrada na Solarin Autos a partir de $800 a unidade.
 * Pode ser transportada apenas em um Packer.
 
-***Peças***
+### Peças
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
 
 * É uma carga utilizada nas empresas que vendem carparts. (e.g. Oficinas mecânicas)
 * Pode ser encontrada na Solarin Autos a partir de $250 por caixa.
 * Pode ser transportada por qualquer veículo que aceite caixas.
 
-***Agregado***
+### Agregado
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
 
 * É uma carga utilizada na indústria Concretos Ocean Docks.
 * Pode ser encontrada na Pedreira de Fort Carson a partir de $100 a tonelada.
 * Pode ser transportada apenas em Flatbed ou em Article Trailer 2.
 
-***Tijolos***
+### Tijolos
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
 
 * É uma carga utilizada nas construções de Rockshore e Doherty.
 * Pode ser encontrada na Concretos Ocean Docks a partir de $540 por pallet de tijolos.
 * Pode ser transportada apenas em DFT-30 e Yosemite.
 
-***Papel***
+### Papel
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
 
 * É uma carga utilizada na empresa de anúncios.
@@ -262,7 +254,7 @@ O Forklift é um veículo especial dado como benefício a facções oficiais que
 
 As caixas tradicionais de madeira serão carregadas em até três (3) unidades no pallet do Forklift, já as caixas de metais, que carregam armas e moedas, apenas poderão ser carregadas de duas (2) por vez no pallet. Não é possível carregar uma caixa tradicional de madeira e uma caixa de metal juntas no mesmo pallet.
 
-**Observação:** O pallet e as caixas acompanham o movimento do braço mecânico do Forklift, basta apenas pressionar o oito (8) e dois (2) do teclado numérico. Os comandos utilizados para carregar o Fortklift com cargas são os mesmos, sendo os comandos de /carga e /industria.
+### Observação: O pallet e as caixas acompanham o movimento do braço mecânico do Forklift, basta apenas pressionar o oito (8) e dois (2) do teclado numérico. Os comandos utilizados para carregar o Fortklift com cargas são os mesmos, sendo os comandos de /carga e /industria.
 
 ## Comandos
 
@@ -278,7 +270,7 @@ As caixas tradicionais de madeira serão carregadas em até três (3) unidades n
   * vender - Utilizado para vender a caixa em uma empresa.
   * preco - Utilizado para informar o preço que a empresa está pagando na carga.
   * lista - Utilizado para exibir a lista de cargas no porta-malas do veículo próximo, sendo possível selecioná-la para retirar.
-  *info - Utilizado para mostrar qual carga você está carregando em seu veículo. Este comando só funciona com cargas dos tipos tijolos, cereais, malte, madeira, veículos, agregado e transformador em veículos como o DFT-30 e Flatbed.
+  * info - Utilizado para mostrar qual carga você está carregando em seu veículo. Este comando só funciona com cargas dos tipos tijolos, cereais, malte, madeira, veículos, agregado e transformador em veículos como o DFT-30 e Flatbed.
 
 * /tpda
 Utilizado para exibir um menu com algumas opções, dentro das opções disponíveis existe a lista de indústrias e seus respectivos status e um resumo de sua situação, informações de empresas aceitando cargas, seus respectivos valores e quantidade necessária e por último, todas as informações sobre o navio.
@@ -291,9 +283,10 @@ Utilizado para exibir um menu com algumas opções, dentro das opções disponí
 * /precocarga [preço] [tipo] [quantidade de caixas/galões]
 Utilizado para definir o preço e a quantidade de caixas ou galões que a sua empresa necessita para abastecer o seu estoque de produtos. Em postos de combustível haverá o campo tipo que irá definir qual carga você irá querer, se é eletrônicos ou combustível, nas demais empresas essa opção não aparece, dessa forma não é preciso digitá-la ao usar o comando.
 
-## Dicas de Roleplay de Trucker
+## Dicas de Roleplay Trucker
 É importante que você desenvolva o seu personagem, para que ele seja muito mais do que um simples caminhoneiro. Lembre-se que ser um caminhoneiro é apenas uma profissão, e que como na vida real, os personagens devem conter uma riqueza de detalhes e um aprofundamento muito maior. Desenvolva hobbies, costumes, traumas, medos, sonhos, paixões e mais. Muitos dos caminhoneiros nos Estados Unidos fazem parte de comunidades com outros colegas de profissão. Eles utilizam o rádio, por exemplo, para conversar, contar piadas, histórias e interagir. Boa parte deles amam o que fazem, vivendo sobre a estrada durante a maior parte do tempo. Eles exibem suas máquinas, únicas, com motores de alta potência e pinturas customizadas, orgulhosos do que conquistaram. Defendem a profissão e lutam por melhores condições de trabalho e direitos. É extremamente irracional, por exemplo, ver caminhoneiros que passam o dia trabalhando e, à noite, estão em boates, andando em Jesters ou Banshees. Além de não fazer sentido nenhum, vai contra as regras do servidor. 
 Durante o trabalho, seguem abaixo apenas alguns exemplos de roleplays que podem ser desenvolvido para enriquecer o ambiente interpretativo, dando mais realidade à profissão. Além dos citados abaixo, crie os seus, usando da criatividade e de ideias da comunidade.
+
 * Pneu furado;
 * Carga danificada;
 * Carga errada;
@@ -314,3 +307,11 @@ Durante o trabalho, seguem abaixo apenas alguns exemplos de roleplays que podem 
 * Rastreio de carga;
 
 Além disso, lembre-se que o seu personagem não é um robô! Você deve interpretar sono, cansaço e estresse, por exemplo. Apesar de ser permitido (e, em alguns casos, incentivado) o consumo de substâncias lícitas e ilícitas para se manter acordado, tudo tem limite. Não interprete uma jornada de trabalho que não aconteceria na vida real. Dê uma pausa no trabalho, descanse e interaja. Visite uma cidade do interior, entre em um bar ou restaurante e conheça novas pessoas. Alugue um quarto em um motel de estrada, ou use um dos postos de descanso para recuperar a energia. Em suma, não resuma o seu roleplay apenas ao trabalho. 
+
+## Empresas e Sindicatos
+
+<p align="center"><img src="https://i.imgur.com/4UF0DoK.png" width="250" height="246"></p>
+
+No servidor (já existiram e existirão) diversas empresas no setor de transportes, que englobam os caminhoneiros. Devido à necessidade que os donos de negócios têm de abastecerem as suas empresas, esses empreendedores podem assinar contratos de abastecimento com empresas privadas (criadas por outros jogadores). Se a maioria das empresas do setor terciário estiverem pagando um valor baixo pelos produtos procurados, muito provavelmente o motivo seja porque elas já assinaram um contrato com uma dessas empresas de logística e, portanto, não precisam depender de caminhoneiros independentes para o abastecimento. Essas empresas de logística ficam responsáveis por não deixarem as empresas contratantes ficarem sem mercadoria no estoque. Portanto, elas utilizam os caminhoneiros empregados para providenciarem os produtos necessários. Além de ser um caminhoneiro por conta própria (independente), os jogadores também têm a chance de procurar emprego em uma dessas empresas, garantindo uma renda fixa e segurança criando a chance de aprofundar o roleplay civil do personagem. Caso o jogador tenha interesse em ser contratado por uma empresa do setor, ele(a) pode consultar a lista de empresas disponíveis no fórum do Advanced Roleplay e procurar uma companhia que seja do segmento de transporte. Após achar a empresa, entre em contato com os responsáveis (via fórum ou discord) para receber mais instruções sobre como prosseguir com o roleplay. 
+
+Além das empresas, existem os sindicatos que englobam diversos trabalhadores de diferentes segmentos e, entre eles, os caminhoneiros. Os Teamsters, um dos maiores sindicatos dos Estados Unidos, por exemplo, já foram, e são, constantemente, reproduzidos dentro do servidor. Os sindicatos oferecem diferentes vantagens aos seus membros, que podem incluir: canal de segurança privada, veículos reserva, financiamento de caminhões, empréstimos, aposentadoria, plano de saúde e ofertas de contrato. Porém, esses benefícios variam de acordo com o sindicato e a sua gestão. É uma ótima forma de aprofundar o roleplay, assim como é uma oportunidade de interagir com outros jogadores. Lembre-se; no cenário interpretativo, é importante buscar meios de aprofundar o personagem. Empresas e Sindicatos englobam boa parte dos caminhoneiros estadunidenses. Os Teamsters, por exemplo, contam com mais de um milhão e trezentos mil membros, de acordo com o levantamento feito em 2014. É importante que o jogador procure meios de diferenciar o roleplay, fugindo do senso comum.
