@@ -81,7 +81,7 @@ Pomares de Leafy Hollow |FleischBerg Cervejaria |
 Fazenda Hilltop | |
 Pedreira Fort Carson | |
 
-<p align="center">Mapa de todas indústrias primárias, secundárias e terciárias.![teste](https://imgur.com/FXe1Iai)</p>
+Mapa de todas indústrias primárias, secundárias e terciárias.
 
 ### Produção
 O funcionamento de cada indústria é bem parecido, o que muda é sua categoria. As indústrias secundárias dependem de um certo produto para conseguir produzir outro. Já as indústria primárias não precisam de nada para produzir algo. A indústria mais complexa de produção é a SA Alimentos Processados que é uma exceção das indústrias secundárias, ela necessita de 5 produtos diferentes para produzir as caixas de comida necessita-se de 10 unidades de cereal para produzir 15 caixas de comida, ou seja, necessita de 10 toneladas para ser produzido 15 caixas de comida.
@@ -294,12 +294,12 @@ As caixas tradicionais de madeira serão carregadas em até três (3) unidades n
 
 ## Comandos
 
-* /industria [comprar/vender/info]
+### /industria [comprar/vender/info]
   * comprar - Utilizado para comprar cargas a pé ou utilizando algum veículo. (Possui delay de 1 segundo em sua utilização para evitar Flood de comando).
   * vender - Utilizado para vender cargas à outra indústria estando a pé ou utilizando algum veículo. (Possui delay de 1 segundo em sua utilização para evitar Flood de comando).
   * info - Exibirá as informações da indústria, tais como tipo de produtos, preços de produtos que procura-se e vende-se, bem como estoque atual e estoque máximo.
 
-* /carga [pegar/colocar/dropar/vender/preco/lista/info]
+### /carga [pegar/colocar/dropar/vender/preco/lista/info]
   * pegar - Utilizado para pegar a caixa mais próxima. É utilizado no Forklift para a mesma função.
   * colocar - Utilizado para colocar a caixa no porta-malas do veículo mais próximo. É utilizado no Forklift para a mesma função.
   * dropar - Utilizado para dropar a caixa no chão.
@@ -308,15 +308,15 @@ As caixas tradicionais de madeira serão carregadas em até três (3) unidades n
   * lista - Utilizado para exibir a lista de cargas no porta-malas do veículo próximo, sendo possível selecioná-la para retirar.
   * info - Utilizado para mostrar qual carga você está carregando em seu veículo. Este comando só funciona com cargas dos tipos tijolos, cereais, malte, madeira, veículos, agregado e transformador em veículos como o DFT-30 e Flatbed.
 
-* /tpda
+### /tpda
 Utilizado para exibir um menu com algumas opções, dentro das opções disponíveis existe a lista de indústrias e seus respectivos status e um resumo de sua situação, informações de empresas aceitando cargas, seus respectivos valores e quantidade necessária e por último, todas as informações sobre o navio.
 
-* /trailer [desengatar/luzes/carga]
+### /trailer [desengatar/luzes/carga]
   * desengatar - Desengata o trailer de carga do veículo.
   * luzes - Acende as luzes do trailer.
   * carga - Utilizado para mostrar qual carga você está carregando em seu veículo. Este comando só funciona com cargas dos tipos cereais, malte, agregado e leite no trailer engatado no veiculo.
 
-* /precocarga [preço] [tipo] [quantidade de caixas/galões]
+### /precocarga [preço] [tipo] [quantidade de caixas/galões]
 Utilizado para definir o preço e a quantidade de caixas ou galões que a sua empresa necessita para abastecer o seu estoque de produtos. Em postos de combustível haverá o campo tipo que irá definir qual carga você irá querer, se é eletrônicos ou combustível, nas demais empresas essa opção não aparece, dessa forma não é preciso digitá-la ao usar o comando.
 
 ## Dicas de Roleplay Trucker
