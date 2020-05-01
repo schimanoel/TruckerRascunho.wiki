@@ -62,6 +62,9 @@ A produção de novas cargas ocorre a cada uma (1) hora exata no servidor, ou se
 
 ### Consumo
 Cada indústria secundária necessita de alguma matéria prima para produzir algo, dessa forma, ela se torna uma indústria consumidora de alguma carga do sistema. As indústrias terciárias apenas consomem produtos, ela são responsáveis por receber produtos já prontos e consumi-los por hora, ou seja, irá consumir em horas fechadas como 9:00, 12:00, 13:00, 17:00 e etc. As indústrias terciárias não possuem um propósito fixo para o consumo.
+
+### Diagrama
+<p align="center"><img src="https://i.imgur.com/r2G7nC0.png" width="500" height="1117"></p>
  
 ## Empresas Oficiais
 Existem as indústrias terciárias que consomem produtos e não possuem ainda um propósito fixo, porém, agora existem as empresas oficiais que são empresas que são gerenciadas por um algoritmo de solicitação de abastecimento automático e possuem um propósito de consumo, essas empresas nunca serão gerenciadas por players.
@@ -71,9 +74,6 @@ Existem as indústrias terciárias que consomem produtos e não possuem ainda um
 * Cada veículo comprado será descontada um produto.
 * Cada veículo vendido para a concessionária será adicionado um produto.
 * Localizada abaixo do complexo de viadutos em Commerce.
-
-## Diagrama
-<p align="center"><img src="https://i.imgur.com/r2G7nC0.png" width="500" height="1117"></p>
 
 ## Cargas
 O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-dia pelos usuários. O caminhoneiro deverá conhecer todas elas e como transportá-las para conseguir se dar bem.
