@@ -72,10 +72,7 @@ Existem as indústrias terciárias que consomem produtos e não possuem ainda um
 * Cada veículo vendido para a concessionária será adicionado um produto.
 * Localizada abaixo do complexo de viadutos em Commerce.
 
-## Empresas Property Team
-As empresas que estiverem sendo gerenciadas pela Property Team estarão com um algoritmo de solicitação de abastecimento automático parecido com o das empresas oficiais. Essas empresas tem como dono na mensagem ao passar no ícone "ESTADO DE SAN ANDREAS".
-
-<p align="center">Diagrama Trucker</p>
+## Diagrama
 <p align="center"><img src="https://i.imgur.com/r2G7nC0.png" width="500" height="1117"></p>
 
 ## CARGAS 
@@ -236,3 +233,30 @@ O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-
 
 * É uma carga utilizada na empresa de anúncios.
 * Pode ser encontrada na Serraria de Angel Pine a partir de $220 por caixa.
+
+## Cargos
+Existem seis ranks que possuem permissões diferentes nesse grande sistema, dos quais você pode conquistar ao passar um respectivo tempo no emprego. 
+
+**Courier Trainee (1)**
+Horas Necessárias: 0
+Pode transportar carga em: Picador, Sadler, Bobcat, Walton e Yosemite.
+
+**Courier (2)**
+Horas Necessárias: 12
+Pode transportar carga em: Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun e Burrito.
+
+**Professional Courier (3)**
+Horas Necessárias: 24
+Pode transportar carga em: Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo e Boxville.
+
+**Trucker Trainee (4)**
+Horas Necessárias: 32
+Pode transportar carga em: Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo, Boxville, Benson, Mule, DFT-30, Packer e Securicar.
+
+**Trucker (5)**
+Horas Necessárias: 48
+Pode transportar carga em: Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo, Boxville, Benson, Mule, DFT-30, Packer, Securicar, Yankee e Flatbed.
+
+**Professional Trucker (6)**
+Horas Necessárias: 70
+Pode transportar carga em: Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo, Boxville, Benson, Mule, DFT-30, Packer, Securicar, Yankee, Flatbed, Article Trailer I, Article Trailer II e Petrol Trailer.
