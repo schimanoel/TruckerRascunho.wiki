@@ -245,3 +245,47 @@ Cargo | Horas Necessárias | Pode Transportar
 4º Trucker Trainee | 32 | Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo e Boxville.
 5º Trucker | 48 | Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo, Boxville, Benson, Mule, DFT-30, Packer, Securicar, Yankee e Flatbed.
 6º Professional Trucker | 70 | Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo, Boxville, Benson, Mule, DFT-30, Packer, Securicar, Yankee, Flatbed, Article Trailer I, Article Trailer II e Petrol Trailer.
+
+## Navio
+<p align="center"><img src="https://i.imgur.com/rzazeVD.jpg" width="500" height="500"></p>
+
+O navio é uma parte fundamental desse sistema, ele tem como objetivo principal o escoamento de cargas para fora de San Andreas e também o balanceamento do preço mínimo de cada mercadoria. Os empresários deverão ter em mente que o preço pago no navio é o mínimo a ser pedido por caixa e que por este motivo, ele deve deixar mais atrativo a venda das caixas a sua empresa e não no navio. O navio recebe caixas de _roupas_, _eletrônicos_, _comida_ e _mobília_ e _galões de combustível_, todos os estoques dessas áreas de recebimento resetam totalmente após o navio zarpar e chegar um novo para o abastecimento. O navio fica cerca de vinte minutos (20 min) ancorado no porto de Los Santos e demora até dez minutos (10 min) após o último sair para um novo ancorar. Cada um possui um nome diferente e poderá ser visualizado na segunda linha do comando /tpda de Informações do Navio.
+
+É extremamente **PROIBIDA** a entrada de veículos que não sejam empilhadeiras (Forklift) no convés do navio. Apenas Forklift deverá entrar no convés do navio para vender caixas. Os caminhoneiros poderão entregar a caixa a pé uma por vez, ou se tiverem permissão para utilizar o Forklift, poderão entregar até 3 caixas por vez. 
+
+As rampas de acesso levantam em um minuto antes do navio sair, dessa forma quem estiver dentro irá ficar preso. Não se preocupe, o navio irá informar quanto tempo falta para ir embora. As rampas de acesso descem depois de trinta segundos (30s) após ancorar no porto.
+
+## Forklift
+<p align="center"><img src="https://i.imgur.com/AHqHtZ5.png" width="250" height="192"></p>
+
+O Forklift é um veículo especial dado como benefício a facções oficiais que são voltadas para este emprego. O veículo tem como principal objetivo diminuir o tempo de carregamento e descarregamento de caixas, sendo possível carregar até três (3) de uma vez só.
+
+As caixas tradicionais de madeira serão carregadas em até três (3) unidades no pallet do Forklift, já as caixas de metais, que carregam armas e moedas, apenas poderão ser carregadas de duas (2) por vez no pallet. Não é possível carregar uma caixa tradicional de madeira e uma caixa de metal juntas no mesmo pallet.
+
+**Observação:** O pallet e as caixas acompanham o movimento do braço mecânico do Forklift, basta apenas pressionar o oito (8) e dois (2) do teclado numérico. Os comandos utilizados para carregar o Fortklift com cargas são os mesmos, sendo os comandos de /carga e /industria.
+
+## Comandos
+
+* /industria [comprar/vender/info]
+  * comprar - Utilizado para comprar cargas a pé ou utilizando algum veículo. (Possui delay de 1 segundo em sua utilização para evitar Flood de comando).
+  * vender - Utilizado para vender cargas à outra indústria estando a pé ou utilizando algum veículo. (Possui delay de 1 segundo em sua utilização para evitar Flood de comando).
+  * /info - Exibirá as informações da indústria, tais como tipo de produtos, preços de produtos que procura-se e vende-se, bem como estoque atual e estoque máximo.
+
+* /carga [pegar/colocar/dropar/vender/preco/lista/info]
+  * /carga pegar | Utilizado para pegar a caixa mais próxima. É utilizado no Forklift para a mesma função.
+  * /carga colocar | Utilizado para colocar a caixa no porta-malas do veículo mais próximo. É utilizado no Forklift para a mesma função.
+  * /carga dropar | Utilizado para dropar a caixa no chão.
+  * /carga vender | Utilizado para vender a caixa em uma empresa.
+  * /carga preco | Utilizado para informar o preço que a empresa está pagando na carga.
+  */carga lista | Utilizado para exibir a lista de cargas no porta-malas do veículo próximo, sendo possível selecioná-la para retirar.
+  */carga info | info - Utilizado para mostrar qual carga você está carregando em seu veículo. Este comando só funciona com cargas dos tipos tijolos, cereais, malte, madeira, veículos, agregado e transformador em veículos como o DFT-30 e Flatbed.
+
+info - Utilizado para mostrar qual carga você está carregando em seu veículo. Este comando só funciona com cargas dos tipos tijolos, cereais, malte, madeira, veículos, agregado e transformador em veículos como o DFT-30 e Flatbed.
+/tpda
+Utilizado para exibir um menu com algumas opções, dentro das opções disponíveis existe a lista de indústrias e seus respectivos status e um resumo de sua situação, informações de empresas aceitando cargas, seus respectivos valores e quantidade necessária e por último, todas as informações sobre o navio.
+/trailer [desengatar/luzes/carga]
+desengata - Desengata o trailer de carga do veículo.
+luzes - Acende as luzes do trailer.
+carga - Utilizado para mostrar qual carga você está carregando em seu veículo. Este comando só funciona com cargas dos tipos cereais, malte, agregado e leite no trailer engatado no veiculo.
+/precocarga [preço] [tipo] [quantidade de caixas/galões]
+Utilizado para definir o preço e a quantidade de caixas ou galões que a sua empresa necessita para abastecer o seu estoque de produtos. Em postos de combustível haverá o campo tipo que irá definir qual carga você irá querer, se é eletrônicos ou combustível, nas demais empresas essa opção não aparece, dessa forma não é preciso digitá-la ao usar o comando.
