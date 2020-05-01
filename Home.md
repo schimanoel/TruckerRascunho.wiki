@@ -28,6 +28,12 @@
   * [Agregado](https://github.com/schimanoel/TruckerRascunho/wiki#agregado)
   * [Tijolos](https://github.com/schimanoel/TruckerRascunho/wiki#tijolos)
   * [Papel](https://github.com/schimanoel/TruckerRascunho/wiki#papel)
+* [Cargos](https://github.com/schimanoel/TruckerRascunho/wiki#cargos)
+*[Navio](https://github.com/schimanoel/TruckerRascunho/wiki#navio)
+* [Forklift](https://github.com/schimanoel/TruckerRascunho/wiki#forklift)
+* [Comandos](https://github.com/schimanoel/TruckerRascunho/wiki#comandos)
+* [Dicas de Roleplay](https://github.com/schimanoel/TruckerRascunho/wiki#dicas-de-roleplay-trucker)
+* [Empresas e Sindicatos](https://github.com/schimanoel/TruckerRascunho/wiki#empresas-e-sindicatos)
 <p align="center"><img src="https://i.imgur.com/LLJcSJx.png width="500" height="220"></p>
 
 ## Introdução
