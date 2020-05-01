@@ -113,20 +113,20 @@ O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-
 
 Carga |  Informações
 ------------ | -------------
-Carne | É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados, pode ser encontrada nas fazendas a partir de $70 por caixa e é transportada por qualquer veículo que aceite caixas.
-Ovos | É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados, pode ser encontrada nas fazendas a partir de $70 por caixa e é transportada por qualquer veículo que aceite caixas.
-Frutas | É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados. É utilizada na fabricação de bebidas na Destilaria Fort Carson, pode ser encontrada nas fazendas a partir de $70 por caixa e é transportada por qualquer veículo que aceite caixas.
-Cereais | É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados, pode ser encontrada nas fazendas a partir de $30 por caixa e é transportada apenas em Flatbed ou em Article Trailer 2.
-Malte | É utilizada na fabricação de bebidas na FleischBerg Cervejaria, pode ser encontrada na Las Payasadas Malteria por $230 a tonelada e é transportada apenas em Flatbed ou em Article Trailer 2.
-Leite | É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados, pode ser encontrada nas fazendas a partir de $30 a cada 100 galões e é transportada apenas em veículos com trailer de líquidos (Petrol Tank).
-Algodão | É utilizada na fabricação de roupas na Doherty Têxtil, pode ser encontrada nas fazendas a partir de $30 por caixa e pode ser transportada por qualquer veículo que aceite caixas.
-Madeira | É utilizada na fabricação de mobílias na Serraria de Angel Pine, pode ser encontrada na fazenda ao oeste de Blueberry e é transportada apenas em um DFT-30.
-Sucata | É utilizada na fabricação de aço na Siderurgica de San Andreas, pode ser encontrada na Whetstone Sucatas a partir de $80 por sucata de carro e é transportada apenas em veículo Flatbed.
-Aço | É utilizada na fabricação de eletrônicos na Shafted Appliances, armas na San Andreas Federal Weapon Factory, fabricação de veículos na Solarin Autos, peças na Solarin Autos. Pode ser encontrada na Whetstone Sucatas a partir de $80 por sucata de carro e pode ser transportada apenas em veículo Flatbed.
-Comida | É uma carga utilizada nas empresas que vendem comidas. (e.g. Fast Foods), pode ser encontrada na SA Alimentos Processados a partir de $190 por caixa e é transportada por qualquer veículo que aceite caixas.
-Roupas | É uma carga utilizada nas empresas que vendem roupas e pode ser encontrada na Doherty Têxtil a partir de $210 por caixa e é transportada por qualquer veículo que aceite caixas.
-Armas | É uma carga utilizada nas empresas que vendem armas. Pode ser encontrada na SA Federal Weapon Factory a partir de $250 por caixa. É ser transportada apenas por Securicar e esta carga é diferente das outras, uma caixa metálica grande.
-Moedas | É uma carga utilizada para o abastecimento dos bancos. Pode ser encontrada na fazenda ao oeste de Blueberry, e é transportada apenas por Securicar. A caixa é metálica e grande.
+Carnes | É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados. Pode ser encontrada nas fazendas a partir de $70 por caixa e é transportada por qualquer veículo que aceite caixas.
+Ovos | É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados. Pode ser encontrada nas fazendas a partir de $70 por caixa e é transportada por qualquer veículo que aceite caixas.
+Frutas | É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados. É utilizada na fabricação de bebidas na Destilaria Fort Carson. Pode ser encontrada nas fazendas a partir de $70 por caixa e é transportada por qualquer veículo que aceite caixas.
+Cereais | É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados. Pode ser encontrada nas fazendas a partir de $30 por caixa e é transportada apenas em Flatbed ou Article Trailer 2.
+Malte | É utilizada na fabricação de bebidas na FleischBerg Cervejaria. Pode ser encontrada na Las Payasadas Malteria por $230 a tonelada e é transportada apenas em Flatbed ou Article Trailer 2.
+Leite | É uma das cinco cargas necessárias para a fabricação de caixas de comidas na SA Alimentos Processados. Pode ser encontrada nas fazendas a partir de $30 a cada 100 galões e é transportada apenas em veículos com trailer de líquidos (Petrol Tank).
+Algodão | É utilizada na fabricação de roupas na Doherty Têxtil. Pode ser encontrada nas fazendas a partir de $30 por caixa e pode ser transportada por qualquer veículo que aceite caixas.
+Madeira | É utilizada na fabricação de mobílias na Serraria de Angel Pine. Pode ser encontrada na fazenda ao oeste de Blueberry e é transportada apenas em um DFT-30.
+Sucata | É utilizada na fabricação de aço na Siderúrgica de San Andreas. Pode ser encontrada na Whetstone Sucatas a partir de $80 por sucata de carro e é transportada apenas em veículo Flatbed.
+Aço | É utilizada na fabricação de eletrônicos na Shafted Appliances, armas na San Andreas Federal Weapon Factory, fabricação de veículos na Solarin Autos e peças na Solarin Autos. Pode ser encontrada na Whetstone Sucatas a partir de $80 por sucata de carro e é transportada apenas em veículo Flatbed.
+Comida | É utilizada nas empresas que vendem comidas. Pode ser encontrada na SA Alimentos Processados a partir de $190 por caixa e é transportada por qualquer veículo que aceite caixas.
+Roupas | É utilizada nas empresas que vendem roupas e pode ser encontrada na Doherty Têxtil a partir de $210 por caixa e é transportada por qualquer veículo que aceite caixas.
+Armas | É utilizada nas empresas que vendem armas. Pode ser encontrada na SA Federal Weapon Factory a partir de $250 por caixa. É ser transportada apenas por Securicar. Esta carga é diferente das outras, uma caixa metálica grande.
+Moedas | É utilizada para o abastecimento dos bancos. Pode ser encontrada na fazenda ao oeste de Blueberry, e é transportada apenas por Securicar. A caixa é metálica e grande.
 Bebidas | É uma carga utilizada nas empresas que vendem bebidas. Pode ser encontrada na Destilaria de Fort Carson a partir de $210 por caixa e é transportada por qualquer veículo que aceite caixas.
 Transformadores | É uma carga utilizada para o abastecimento na Subestação Bone County e Usina Sherman Dam. Pode ser encontrada na Shafted Appliances a partir de $1,000 a unidade e é transportada apenas em um DFT-30.
 Veículos | É uma carga utilizada na concessionária e pode ser encontrada na Solarin Autos a partir de $800 a unidade. É transportada apenas em um Packer.
