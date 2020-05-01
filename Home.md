@@ -219,12 +219,14 @@ O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-
 
 ***Agregado***
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
+
 * É uma carga utilizada na indústria Concretos Ocean Docks.
 * Pode ser encontrada na Pedreira de Fort Carson a partir de $100 a tonelada.
 * Pode ser transportada apenas em Flatbed ou em Article Trailer 2.
 
 ***Tijolos***
 <p align="center"><img src="https://i.imgur.com/RW4TQ11.png" width="162" height="177"></p>
+
 * É uma carga utilizada nas construções de Rockshore e Doherty.
 * Pode ser encontrada na Concretos Ocean Docks a partir de $540 por pallet de tijolos.
 * Pode ser transportada apenas em DFT-30 e Yosemite.
