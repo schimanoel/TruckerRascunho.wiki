@@ -55,15 +55,15 @@ Pedreira Fort Carson | |
 
 <p align="center">Mapa de todas indústrias primárias, secundárias e terciárias.![teste](https://imgur.com/FXe1Iai)</p>
 
-## PRODUÇÃO
+## Produção
 O funcionamento de cada indústria é bem parecido, o que muda é sua categoria. As indústrias secundárias dependem de um certo produto para conseguir produzir outro. Já as indústria primárias não precisam de nada para produzir algo. A indústria mais complexa de produção é a SA Alimentos Processados que é uma exceção das indústrias secundárias, ela necessita de 5 produtos diferentes para produzir as caixas de comida necessita-se de 10 unidades de cereal para produzir 15 caixas de comida, ou seja, necessita de 10 toneladas para ser produzido 15 caixas de comida.
 
 A produção de novas cargas ocorre a cada uma (1) hora exata no servidor, ou seja, irá acontecer em horas fechadas como 9:00, 12:00, 13:00, 17:00 e etc. Se caso a indústria não conseguir produzir a carga ela não irá consumir a matéria-prima para produção, ela irá apenas consumir quando tiver o suficiente para produzir o que é pedido. A indústria só produz a quantidade de carga por hora exposta no **/tpda**. Solarin Autos necessita de 10 unidades (caixas) de Aço para produzir 350 caixas de peças, se tiver as 10 unidades de aço irá produzir, caso tenha apenas 9, não irá produzir, se tiver 20 unidades de aço, ela irá apenas produzir uma vez e retirar apenas 10 unidades de aço.
 
-## CONSUMO
+## Consumo
 Cada indústria secundária necessita de alguma matéria prima para produzir algo, dessa forma, ela se torna uma indústria consumidora de alguma carga do sistema. As indústrias terciárias apenas consomem produtos, ela são responsáveis por receber produtos já prontos e consumi-los por hora, ou seja, irá consumir em horas fechadas como 9:00, 12:00, 13:00, 17:00 e etc. As indústrias terciárias não possuem um propósito fixo para o consumo.
  
-## EMPRESAS OFICIAIS
+## Empresas Oficiais
 Existem as indústrias terciárias que consomem produtos e não possuem ainda um propósito fixo, porém, agora existem as empresas oficiais que são empresas que são gerenciadas por um algoritmo de solicitação de abastecimento automático e possuem um propósito de consumo, essas empresas nunca serão gerenciadas por players.
 
 **Exemplo:**
@@ -75,7 +75,7 @@ Existem as indústrias terciárias que consomem produtos e não possuem ainda um
 ## Diagrama
 <p align="center"><img src="https://i.imgur.com/r2G7nC0.png" width="500" height="1117"></p>
 
-## CARGAS 
+## Cargas
 O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-dia pelos usuários. O caminhoneiro deverá conhecer todas elas e como transportá-las para conseguir se dar bem.
 
 ***Carnes***
