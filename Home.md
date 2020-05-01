@@ -237,26 +237,11 @@ O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-
 ## Cargos
 Existem seis ranks que possuem permissões diferentes nesse grande sistema, dos quais você pode conquistar ao passar um respectivo tempo no emprego. 
 
-**Courier Trainee (1)**
-Horas Necessárias: 0
-Pode transportar carga em: Picador, Sadler, Bobcat, Walton e Yosemite.
-
-**Courier (2)**
-Horas Necessárias: 12
-Pode transportar carga em: Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun e Burrito.
-
-**Professional Courier (3)**
-Horas Necessárias: 24
-Pode transportar carga em: Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo e Boxville.
-
-**Trucker Trainee (4)**
-Horas Necessárias: 32
-Pode transportar carga em: Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo, Boxville, Benson, Mule, DFT-30, Packer e Securicar.
-
-**Trucker (5)**
-Horas Necessárias: 48
-Pode transportar carga em: Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo, Boxville, Benson, Mule, DFT-30, Packer, Securicar, Yankee e Flatbed.
-
-**Professional Trucker (6)**
-Horas Necessárias: 70
-Pode transportar carga em: Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo, Boxville, Benson, Mule, DFT-30, Packer, Securicar, Yankee, Flatbed, Article Trailer I, Article Trailer II e Petrol Trailer.
+Cargo | Horas Necessárias | Pode Transportar
+------------ | ------------- | -------------
+1º Courier Trainee | 0 | Picador, Sadler, Bobcat, Walton e Yosemite.
+2º Courier | 12 | Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun e Burrito.
+3º Professional | 24 | Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo e Boxville.
+4º Trucker Trainee | 32 | Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo e Boxville.
+5º Trucker | 48 | Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo, Boxville, Benson, Mule, DFT-30, Packer, Securicar, Yankee e Flatbed.
+6º Professional Trucker | 70 | Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun, Burrito, Rumpo, Boxville, Benson, Mule, DFT-30, Packer, Securicar, Yankee, Flatbed, Article Trailer I, Article Trailer II e Petrol Trailer.
