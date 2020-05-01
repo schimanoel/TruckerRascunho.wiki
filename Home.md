@@ -284,9 +284,33 @@ As caixas tradicionais de madeira serão carregadas em até três (3) unidades n
 Utilizado para exibir um menu com algumas opções, dentro das opções disponíveis existe a lista de indústrias e seus respectivos status e um resumo de sua situação, informações de empresas aceitando cargas, seus respectivos valores e quantidade necessária e por último, todas as informações sobre o navio.
 
 * /trailer [desengatar/luzes/carga]
-  * desengata - Desengata o trailer de carga do veículo.
+  * desengatar - Desengata o trailer de carga do veículo.
   * luzes - Acende as luzes do trailer.
   * carga - Utilizado para mostrar qual carga você está carregando em seu veículo. Este comando só funciona com cargas dos tipos cereais, malte, agregado e leite no trailer engatado no veiculo.
 
 * /precocarga [preço] [tipo] [quantidade de caixas/galões]
 Utilizado para definir o preço e a quantidade de caixas ou galões que a sua empresa necessita para abastecer o seu estoque de produtos. Em postos de combustível haverá o campo tipo que irá definir qual carga você irá querer, se é eletrônicos ou combustível, nas demais empresas essa opção não aparece, dessa forma não é preciso digitá-la ao usar o comando.
+
+## Dicas de Roleplay de Trucker
+É importante que você desenvolva o seu personagem, para que ele seja muito mais do que um simples caminhoneiro. Lembre-se que ser um caminhoneiro é apenas uma profissão, e que como na vida real, os personagens devem conter uma riqueza de detalhes e um aprofundamento muito maior. Desenvolva hobbies, costumes, traumas, medos, sonhos, paixões e mais. Muitos dos caminhoneiros nos Estados Unidos fazem parte de comunidades com outros colegas de profissão. Eles utilizam o rádio, por exemplo, para conversar, contar piadas, histórias e interagir. Boa parte deles amam o que fazem, vivendo sobre a estrada durante a maior parte do tempo. Eles exibem suas máquinas, únicas, com motores de alta potência e pinturas customizadas, orgulhosos do que conquistaram. Defendem a profissão e lutam por melhores condições de trabalho e direitos. É extremamente irracional, por exemplo, ver caminhoneiros que passam o dia trabalhando e, à noite, estão em boates, andando em Jesters ou Banshees. Além de não fazer sentido nenhum, vai contra as regras do servidor. 
+Durante o trabalho, seguem abaixo apenas alguns exemplos de roleplays que podem ser desenvolvido para enriquecer o ambiente interpretativo, dando mais realidade à profissão. Além dos citados abaixo, crie os seus, usando da criatividade e de ideias da comunidade.
+* Pneu furado;
+* Carga danificada;
+* Carga errada;
+* Limite de peso excedido;
+* Rotas alternativas;
+* Atrasos na coleta/retirada de material;
+* Limpeza do caminhão;
+* Manutenção preventiva do caminhão;
+* Pausa para refeições;
+* Pausa para descanso (postos de repouso);
+* Falha no GPS;
+* Estresse;
+* Saudade de casa/família;
+* Uso de energéticos/drogas para se manter acordado(a);
+* Problemas mecânicos;
+* Desenvolvimento de pintura e adesivagem personalizada;
+* Contratar uma empresa para instalação do botão de pânico;
+* Rastreio de carga;
+
+Além disso, lembre-se que o seu personagem não é um robô! Você deve interpretar sono, cansaço e estresse, por exemplo. Apesar de ser permitido (e, em alguns casos, incentivado) o consumo de substâncias lícitas e ilícitas para se manter acordado, tudo tem limite. Não interprete uma jornada de trabalho que não aconteceria na vida real. Dê uma pausa no trabalho, descanse e interaja. Visite uma cidade do interior, entre em um bar ou restaurante e conheça novas pessoas. Alugue um quarto em um motel de estrada, ou use um dos postos de descanso para recuperar a energia. Em suma, não resuma o seu roleplay apenas ao trabalho. 
