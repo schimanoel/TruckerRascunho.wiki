@@ -254,7 +254,7 @@ O Forklift é um veículo especial dado como benefício a facções oficiais que
 
 As caixas tradicionais de madeira serão carregadas em até três (3) unidades no pallet do Forklift, já as caixas de metais, que carregam armas e moedas, apenas poderão ser carregadas de duas (2) por vez no pallet. Não é possível carregar uma caixa tradicional de madeira e uma caixa de metal juntas no mesmo pallet.
 
-### Observação: O pallet e as caixas acompanham o movimento do braço mecânico do Forklift, basta apenas pressionar o oito (8) e dois (2) do teclado numérico. Os comandos utilizados para carregar o Fortklift com cargas são os mesmos, sendo os comandos de /carga e /industria.
+**Observação:** O pallet e as caixas acompanham o movimento do braço mecânico do Forklift, basta apenas pressionar o oito (8) e dois (2) do teclado numérico. Os comandos utilizados para carregar o Fortklift com cargas são os mesmos, sendo os comandos de /carga e /industria.
 
 ## Comandos
 
