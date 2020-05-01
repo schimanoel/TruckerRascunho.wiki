@@ -132,7 +132,7 @@ Transformadores | É uma carga utilizada para o abastecimento na Subestação Bo
 Veículos | É uma carga utilizada na concessionária e pode ser encontrada na Solarin Autos a partir de $800 a unidade. É transportada apenas em um Packer.
 Peças | É uma carga utilizada nas empresas que vendem carparts. Pode ser encontrada na Solarin Autos a partir de $250 por caixa e é transportada por qualquer veículo que aceite caixas.
 Agregado | É uma carga utilizada na indústria Concretos Ocean Docks. Pode ser encontrada na Pedreira de Fort Carson a partir de $100 a tonelada e é transportada apenas em Flatbed ou em Article Trailer 2.
-Tijolos |  É uma carga utilizada nas construções de Rockshore e Doherty Pode ser encontrada na Concretos Ocean Docks a partir de $540 por pallet de tijolos, e é transportada apenas em DFT-30 e Yosemite.
+Tijolos |  É uma carga utilizada nas construções de Rockshore e Doherty. Pode ser encontrada na Concretos Ocean Docks a partir de $540 por pallet de tijolos, e é transportada apenas em DFT-30 e Yosemite.
 Papel | É uma carga utilizada na empresa de anúncios. Pode ser encontrada na Serraria de Angel Pine a partir de $220 por caixa.
 
 ## Cargos
