@@ -27,7 +27,7 @@ No servidor (já existiram e existirão) diversas empresas no setor de transport
 
 Além das empresas, existem os sindicatos que englobam diversos trabalhadores de diferentes segmentos e, entre eles, os caminhoneiros. Os Teamsters, um dos maiores sindicatos dos Estados Unidos, por exemplo, já foram, e são, constantemente, reproduzidos dentro do servidor. Os sindicatos oferecem diferentes vantagens aos seus membros, que podem incluir: canal de segurança privada, veículos reserva, financiamento de caminhões, empréstimos, aposentadoria, plano de saúde e ofertas de contrato. Porém, esses benefícios variam de acordo com o sindicato e a sua gestão. É uma ótima forma de aprofundar o roleplay, assim como é uma oportunidade de interagir com outros jogadores. Lembre-se; no cenário interpretativo, é importante buscar meios de aprofundar o personagem. Empresas e Sindicatos englobam boa parte dos caminhoneiros estadunidenses. Os Teamsters, por exemplo, contam com mais de um milhão e trezentos mil membros, de acordo com o levantamento feito em 2014. É importante que o jogador procure meios de diferenciar o roleplay, fugindo do senso comum.
 
-## INDÚSTRIAS
+## Indústrias
 <p align="center"><img src="https://i.imgur.com/EDQ5Gva.png" width="150" height="365"></p>
 
 As indústrias são uma peça fundamental para o funcionamento deste grande sistema, ela são divididas em três categorias, as indústrias primárias, secundárias e terciárias. As indústrias primárias são indústrias produtoras de matérias primas ou seja, apenas produzem um determinado produto sem necessitar de outros produtos. As indústrias secundárias são indústrias que produzem produtos a partir do consumo de outros produtos. As indústrias terciárias são indústrias que apenas consomem produtos e não produzem produtos para transporte.
@@ -36,66 +36,22 @@ As indústrias estão localizadas em várias partes do mapa de San Andreas e sã
 
 O sistema conta com quase 30 tipos diferentes de indústrias e mais de 45 indústrias pelo mapa. Cada indústria possui a função de produzir ou consumir uma determinada carga. As cargas produzidas pelas indústrias podem ser consumidas por indústrias secundárias para produzir outras cargas, terciárias para manter algo ou empresas de jogadores (e.g. 24/7's). Quando pensar em iniciar uma rota de carga você deve pensar como será essa rota, nunca se precipite antes de iniciar uma rota, sempre veja as informações no /tpda.
 
-## LISTA DE INDÚSTRIAS
-***PRIMÁRIAS***
-* Refinaria Green Palms
-* SA Federal Mint
-
-* Whetstone Sucatas
-
-* The Panopticon Forest Oeste
-
-* The Panopticon Forest Leste
-
-* Fazenda The Impounder
-
-* Fazenda The Farm on a Rock
-
-* Fazenda Flint Range
-
-* Granja Beacon Hill
-
-* Fazenda Easterboard
-
-* Pomares de Leafy Hollow
-
-* Fazenda Hilltop
-
-* Pedreira Fort Carson
-
-***SECUNDÁRIAS***
-
-* SA Federal Weapon Factory
-
-* Siderurgica San Andreas
- 
-* Serraria Angel Pine
-
-* Doherty Têxtil
-
-* SA Alimentos Processados
-
-* Destilaria Fort Carson
-
-* Shafted Appliances
-
-* Solarin Autos
-
-* Concretos Ocean Docks
-
-* Las Payasadas Maltaria
-
-* FleischBerg Cervejaria
-
-***TERCIÁRIAS***
-
-* Substação Bone County
-
-* Usina Sheman Dam
-
-* Construção de Rockshore
-
-* Construção de Doherty
+## Lista de Indústrias
+Primária | Secundária | Terciária
+------------ | ------------- | -------------
+Refinaria Green Palms |SA Federal Weapon Factory  |Substação Bone County
+SA Federal Mint |Siderurgica San Andreas |Usina Sheman Dam
+Whetstone Sucatas|Serraria Angel Pine  |Construção de Rockshore
+The Panopticon Forest Oeste |Doherty Têxtil |Construção de Doherty
+The Panopticon Forest Leste |SA Alimentos Processados |
+Fazenda The Impounder |Destilaria Fort Carson |
+Fazenda The Farm on a Rock |Shafted Appliances |
+Fazenda Flint Range |Solarin Autos |
+Granja Beacon Hill |Concretos Ocean Docks |
+Fazenda Easterboard |Las Payasadas Maltaria |
+Pomares de Leafy Hollow |FleischBerg Cervejaria |
+Fazenda Hilltop | |
+Pedreira Fort Carson | |
 
 <p align="center">Mapa de todas indústrias primárias, secundárias e terciárias.![teste](https://imgur.com/FXe1Iai)</p>
 
