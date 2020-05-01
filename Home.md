@@ -4,10 +4,32 @@
   * [Lista de Indústrias](https://github.com/schimanoel/TruckerRascunho/wiki#lista-de-ind%C3%BAstrias)
   * [Produção](https://github.com/schimanoel/TruckerRascunho/wiki#produ%C3%A7%C3%A3o)
   * [Consumo](https://github.com/schimanoel/TruckerRascunho/wiki#consumo)
+  * [Digrama](https://github.com/schimanoel/TruckerRascunho/wiki#diagrama)
 * [Empresas Oficiais](https://github.com/schimanoel/TruckerRascunho/wiki#empresas-oficiais)
-
+* [Cargas](https://github.com/schimanoel/TruckerRascunho/wiki#cargas)
+  * [Carnes](https://github.com/schimanoel/TruckerRascunho/wiki#carnes)
+  * [Ovos](https://github.com/schimanoel/TruckerRascunho/wiki#ovos)
+  * [Frutas](https://github.com/schimanoel/TruckerRascunho/wiki#frutas)
+  * [Sereais](https://github.com/schimanoel/TruckerRascunho/wiki#sereais)
+  * [Malte](https://github.com/schimanoel/TruckerRascunho/wiki#malte)
+  * [Leite](https://github.com/schimanoel/TruckerRascunho/wiki#leite)
+  * [Algodão](https://github.com/schimanoel/TruckerRascunho/wiki#algodão)
+  * [Madeira](https://github.com/schimanoel/TruckerRascunho/wiki#madeira)
+  * [Sucata](https://github.com/schimanoel/TruckerRascunho/wiki#sucata)
+  * [Aço](https://github.com/schimanoel/TruckerRascunho/wiki#aço)
+  * [Comida](https://github.com/schimanoel/TruckerRascunho/wiki#comida)
+  * [Roupas](https://github.com/schimanoel/TruckerRascunho/wiki#roupas)
+  * [Armas](https://github.com/schimanoel/TruckerRascunho/wiki#armas)
+  * [Moedas](https://github.com/schimanoel/TruckerRascunho/wiki#moedas)
+  * [Bebidas](https://github.com/schimanoel/TruckerRascunho/wiki#bebidas)
+  * [Transformadores](https://github.com/schimanoel/TruckerRascunho/wiki#transformadores)
+  * [Veículos](https://github.com/schimanoel/TruckerRascunho/wiki#veículos)
+  * [Peças](https://github.com/schimanoel/TruckerRascunho/wiki#peças)
+  * [Agregado](https://github.com/schimanoel/TruckerRascunho/wiki#agregado)
+  * [Tijolos](https://github.com/schimanoel/TruckerRascunho/wiki#tijolos)
+  * [Papel](https://github.com/schimanoel/TruckerRascunho/wiki#papel)
 <p align="center"><img src="https://i.imgur.com/LLJcSJx.png width="500" height="220"></p>
-  
+
 ## Introdução
 O emprego de caminhoneiro é um dos mais complexos e interativos sistemas do servidor, dando total liberdade para você escolher um caminho próprio a ser seguido, o que transportar, como transportar e afins. Mas nem tudo é tão fácil assim, caso você pretenda ser um caminhoneiro autônomo (que trabalha sozinho, sem nenhuma filiação a empresas), você deve possuir o seu próprio veículo para cumprir com as funções do serviço. Você pode trabalhar para uma empresa específica (ou facção) que pode/não disponibilizar os veículos para a rotina de trabalho. Deverá seguir as regras estabelecidas e tudo que lhe for passado pelos responsáveis da empresa/facção.
 
