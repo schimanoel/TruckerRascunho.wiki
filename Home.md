@@ -1,6 +1,6 @@
 <p align="center"><img src="https://i.imgur.com/LLJcSJx.png width="500" height="220"></p>
   
- ## Introdução
+## Introdução
 O emprego de caminhoneiro é um dos mais complexos e interativos sistemas do servidor, dando total liberdade para você escolher um caminho próprio a ser seguido, o que transportar, como transportar e afins. Mas nem tudo é tão fácil assim, caso você pretenda ser um caminhoneiro autônomo (que trabalha sozinho, sem nenhuma filiação a empresas), você deve possuir o seu próprio veículo para cumprir com as funções do serviço. Você pode trabalhar para uma empresa específica (ou facção) que pode/não disponibilizar os veículos para a rotina de trabalho. Deverá seguir as regras estabelecidas e tudo que lhe for passado pelos responsáveis da empresa/facção.
 
 **Sistema consiste em cinco tipos, indústrias primárias, secundárias, terciárias, empresas e navio.**
@@ -19,7 +19,6 @@ Os caminhoneiros são responsáveis pelo abastecimento de todas as empresas (que
 
 **Lembre-se:** Utilizar do sistema para ficar horas farmando dinheiro, sem objetivo nenhum e sem o intuito de aprofundar o seu personagem, interagir e, em suma, fazer roleplay, é quebra de regra e acarretará em **banimento** de conta. Não há nada de errado em ser caminhoneiro, mas é importante que você desenvolva o seu personagem e não resuma a sua jogatina a ficar apenas comprando e vendendo mercadorias. Existem diversas maneiras de expandir o seu roleplay, dando o devido valor ao cenário interpretativo.
 
-
 ## Empresas e Sindicatos
 
 <p align="center"><img src="https://i.imgur.com/4UF0DoK.png" width="250" height="246"></p>
@@ -28,9 +27,7 @@ No servidor (já existiram e existirão) diversas empresas no setor de transport
 
 Além das empresas, existem os sindicatos que englobam diversos trabalhadores de diferentes segmentos e, entre eles, os caminhoneiros. Os Teamsters, um dos maiores sindicatos dos Estados Unidos, por exemplo, já foram, e são, constantemente, reproduzidos dentro do servidor. Os sindicatos oferecem diferentes vantagens aos seus membros, que podem incluir: canal de segurança privada, veículos reserva, financiamento de caminhões, empréstimos, aposentadoria, plano de saúde e ofertas de contrato. Porém, esses benefícios variam de acordo com o sindicato e a sua gestão. É uma ótima forma de aprofundar o roleplay, assim como é uma oportunidade de interagir com outros jogadores. Lembre-se; no cenário interpretativo, é importante buscar meios de aprofundar o personagem. Empresas e Sindicatos englobam boa parte dos caminhoneiros estadunidenses. Os Teamsters, por exemplo, contam com mais de um milhão e trezentos mil membros, de acordo com o levantamento feito em 2014. É importante que o jogador procure meios de diferenciar o roleplay, fugindo do senso comum.
 
-
 ## INDÚSTRIAS
-
 <p align="center"><img src="https://i.imgur.com/EDQ5Gva.png" width="150" height="365"></p>
 
 As indústrias são uma peça fundamental para o funcionamento deste grande sistema, ela são divididas em três categorias, as indústrias primárias, secundárias e terciárias. As indústrias primárias são indústrias produtoras de matérias primas ou seja, apenas produzem um determinado produto sem necessitar de outros produtos. As indústrias secundárias são indústrias que produzem produtos a partir do consumo de outros produtos. As indústrias terciárias são indústrias que apenas consomem produtos e não produzem produtos para transporte.
@@ -40,10 +37,8 @@ As indústrias estão localizadas em várias partes do mapa de San Andreas e sã
 O sistema conta com quase 30 tipos diferentes de indústrias e mais de 45 indústrias pelo mapa. Cada indústria possui a função de produzir ou consumir uma determinada carga. As cargas produzidas pelas indústrias podem ser consumidas por indústrias secundárias para produzir outras cargas, terciárias para manter algo ou empresas de jogadores (e.g. 24/7's). Quando pensar em iniciar uma rota de carga você deve pensar como será essa rota, nunca se precipite antes de iniciar uma rota, sempre veja as informações no /tpda.
 
 ## LISTA DE INDÚSTRIAS
-***Primárias***
-
+***PRIMÁRIAS***
 * Refinaria Green Palms
-
 * SA Federal Mint
 
 * Whetstone Sucatas
@@ -102,7 +97,7 @@ O sistema conta com quase 30 tipos diferentes de indústrias e mais de 45 indús
 
 * Construção de Doherty
 
-<p align="center">Mapa de todas indústrias primárias, secundárias e terciárias.![MAPA COM LOCALIZAÇÕES](https://imgur.com/FXe1Iai)</p>
+<p align="center">Mapa de todas indústrias primárias, secundárias e terciárias.![teste](https://imgur.com/FXe1Iai)</p>
 
 ## PRODUÇÃO
 O funcionamento de cada indústria é bem parecido, o que muda é sua categoria. As indústrias secundárias dependem de um certo produto para conseguir produzir outro. Já as indústria primárias não precisam de nada para produzir algo. A indústria mais complexa de produção é a SA Alimentos Processados que é uma exceção das indústrias secundárias, ela necessita de 5 produtos diferentes para produzir as caixas de comida necessita-se de 10 unidades de cereal para produzir 15 caixas de comida, ou seja, necessita de 10 toneladas para ser produzido 15 caixas de comida.
