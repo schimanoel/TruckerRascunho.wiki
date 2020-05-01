@@ -32,6 +32,11 @@
 * [Navio](https://github.com/schimanoel/TruckerRascunho/wiki#navio)
 * [Forklift](https://github.com/schimanoel/TruckerRascunho/wiki#forklift)
 * [Comandos](https://github.com/schimanoel/TruckerRascunho/wiki#comandos)
+  * [/industria](https://github.com/schimanoel/TruckerRascunho/wiki#industria-comprarvenderinfo)
+  * [/carga](https://github.com/schimanoel/TruckerRascunho/wiki#industria-comprarvenderinfo)
+  * [/tpda](https://github.com/schimanoel/TruckerRascunho/wiki#tpda)
+  * [/trailer](https://github.com/schimanoel/TruckerRascunho/wiki#trailer-desengatarluzescarga)
+  * [/precocarga](https://github.com/schimanoel/TruckerRascunho/wiki#precocarga-pre%C3%A7o-tipo-quantidade-de-caixasgal%C3%B5es)
 * [Dicas de Roleplay](https://github.com/schimanoel/TruckerRascunho/wiki#dicas-de-roleplay-trucker)
 * [Empresas e Sindicatos](https://github.com/schimanoel/TruckerRascunho/wiki#empresas-e-sindicatos)
 <p align="center"><img src="https://i.imgur.com/LLJcSJx.png width="500" height="220"></p>
