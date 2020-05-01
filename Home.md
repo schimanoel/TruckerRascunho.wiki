@@ -1,6 +1,6 @@
 # Trucker System
 * [Introdução](https://github.com/schimanoel/TruckerRascunho/wiki#introdu%C3%A7%C3%A3o)
-* [Indútrias](https://github.com/schimanoel/TruckerRascunho/wiki#ind%C3%BAstrias)
+* [Indústrias](https://github.com/schimanoel/TruckerRascunho/wiki#ind%C3%BAstrias)
   * [Lista de Indústrias](https://github.com/schimanoel/TruckerRascunho/wiki#lista-de-ind%C3%BAstrias)
   * [Produção](https://github.com/schimanoel/TruckerRascunho/wiki#produ%C3%A7%C3%A3o)
   * [Consumo](https://github.com/schimanoel/TruckerRascunho/wiki#consumo)
@@ -10,7 +10,7 @@
   * [Carnes](https://github.com/schimanoel/TruckerRascunho/wiki#carnes)
   * [Ovos](https://github.com/schimanoel/TruckerRascunho/wiki#ovos)
   * [Frutas](https://github.com/schimanoel/TruckerRascunho/wiki#frutas)
-  * [Sereais](https://github.com/schimanoel/TruckerRascunho/wiki#sereais)
+  * [Cereais](https://github.com/schimanoel/TruckerRascunho/wiki#cereais)
   * [Malte](https://github.com/schimanoel/TruckerRascunho/wiki#malte)
   * [Leite](https://github.com/schimanoel/TruckerRascunho/wiki#leite)
   * [Algodão](https://github.com/schimanoel/TruckerRascunho/wiki#algodão)
@@ -54,7 +54,7 @@ Terciárias | Indústrias que dependem de produtos fabricados por indústrias se
 Empresas | Empresas gerenciadas por jogadores que utilizam produtos fabricados por indústrias secundárias para funcionarem, como o /comprar, apenas é possível com o abastecimento dos produtos que a empresa comercializa.
 Navio | Compra determinados produtos para exportação, tendo o seu status de aberto ou fechado alterado a cada quinze minutos (ou seja, caso você não consiga vender um determinado tipo de carga, você pode vendê-la diretamente ao navio). O navio fica ancorado em Ocean Docks, que é uma ÁREA VERDE (local onde a prática de crimes é estritamente PROIBIDA).
 
-Os caminhoneiros são responsáveis pelo abastecimento de todas as empresas (que vendem produtos) no servidor. Sem membros para realizarem as entregas das mercadorias, as empresas não conseguem abastecer os seus estoques e, consequentemente, não poderão vender os produtos que elas normalmente oferecem. Para isso, donos de estabelecimentos podem estabelecer os preços de compra das mercadorias que eles desejam adquirir. Por exemplo, um dono de posto de gasolina pode criar uma nova demanda para mil litros de combustível, pelo preço de $6 por galão. Os caminhoneiros podem verificar todas as demandas existentes através do comando /tpda e escolherem a  que desejam. Ao optar por uma demanda, o caminhoneiro pode consultar, utilizando o mesmo comando, quais as indústrias (primária ou secundária) que fornecem o material procurado. 
+Os caminhoneiros são responsáveis pelo abastecimento de todas as empresas (que vendem produtos) no servidor. Sem membros para realizarem entregas das mercadorias, as empresas não conseguem abastecer seus estoques e, consequentemente, não poderão vender os produtos que elas normalmente oferecem. Para isso, donos de estabelecimentos podem estabelecer os preços de compra das mercadorias que eles desejam adquirir. Por exemplo, um dono de posto de gasolina pode criar uma nova demanda para mil litros de combustível, pelo preço de $6 por galão. Os caminhoneiros podem verificar todas as demandas existentes através do comando **/tpda** e escolherem a  que desejam. Ao optar por uma demanda, o caminhoneiro pode consultar, utilizando o mesmo comando, quais as indústrias (primária ou secundária) que fornecem o material procurado. 
 
 **Atenção:** Nem sempre a empresa que paga mais será a mais lucrativa. Muitas vezes, os caminhoneiros podem lucrar mais desenhando uma rota que economize tempo e otimize o retorno financeiro. Além disso, é necessário observar o lucro obtido por cada viagem, subtraindo o valor de compra dos insumos e pedágio do valor de venda. É preciso, também levar em consideração que não são só as empresas do setor terciário que dependem dos caminhoneiros. As indústrias do setor primário dependem deles para levarem os seus insumos aos compradores do setor secundário e, estes também dependem dos caminhoneiros para vender os produtos produzidos ao terceiro setor. É um sistema extremamente complexo, mas que opera exatamente como na vida real. Observar as rotas que passam por todos os três setores (primário, secundário e terciário) pode ser a opção mais lucrativa para os trabalhadores do setor. 
 
@@ -86,7 +86,7 @@ Pomares de Leafy Hollow |FleischBerg Cervejaria |
 Fazenda Hilltop | |
 Pedreira Fort Carson | |
 
-Mapa de todas indústrias primárias, secundárias e terciárias.
+[Mapa de Todas as Indústrias](https://imgur.com/FXe1Iai)
 
 ### Produção
 O funcionamento de cada indústria é bem parecido, o que muda é sua categoria. As indústrias secundárias dependem de um certo produto para conseguir produzir outro. Já as indústria primárias não precisam de nada para produzir algo. A indústria mais complexa de produção é a SA Alimentos Processados que é uma exceção das indústrias secundárias, ela necessita de 5 produtos diferentes para produzir as caixas de comida necessita-se de 10 unidades de cereal para produzir 15 caixas de comida, ou seja, necessita de 10 toneladas para ser produzido 15 caixas de comida.
