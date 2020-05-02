@@ -109,6 +109,8 @@ Existem as indústrias terciárias que consomem produtos e não possuem ainda um
 * Localizada abaixo do complexo de viadutos em Commerce.
 
 ## Cargas
+<p align="center"><img src="https://i.imgur.com/qCQCt61.png" width="500" height="293"></p>
+
 O sistema possui uma enorme quantidade de cargas e que são necessárias no dia-dia pelos usuários. O caminhoneiro deverá conhecer todas elas e como transportá-las para conseguir se dar bem.
 
 Carga |  Informações
@@ -138,7 +140,7 @@ Papel | É uma carga utilizada na empresa de anúncios. Pode ser encontrada na S
 ## Cargos
 Existem seis ranks que possuem permissões diferentes nesse grande sistema, dos quais você pode conquistar ao passar um respectivo tempo no emprego. 
 
-Cargo | Horas Necessárias | Pode Transportar
+Cargo | Horas Necessárias | Veículos Disponíveis
 ------------ | ------------- | -------------
 1º Courier Trainee | 0 | Picador, Sadler, Bobcat, Walton e Yosemite.
 2º Courier | 12 | Picador, Sadler, Bobcat, Walton, Yosemite, Pony, Topfun e Burrito.
@@ -166,6 +168,7 @@ As caixas tradicionais de madeira serão carregadas em até três (3) unidades n
 **Observação:** O pallet e as caixas acompanham o movimento do braço mecânico do Forklift, basta apenas pressionar o oito (8) e dois (2) do teclado numérico. Os comandos utilizados para carregar o Fortklift com cargas são os mesmos, sendo os comandos de /carga e /industria.
 
 ## Comandos
+<p align="center"><img src="https://i.imgur.com/58JQv7t.png" width="500" height="291"></p>
 
 ### /industria [comprar/vender/info]
   * **comprar** - Utilizado para comprar cargas a pé ou utilizando algum veículo. (Possui delay de 1 segundo em sua utilização para evitar Flood de comando).
@@ -225,3 +228,5 @@ Além disso, lembre-se que o seu personagem não é um robô! Você deve interpr
 No servidor (já existiram e existirão) diversas empresas no setor de transportes, que englobam os caminhoneiros. Devido à necessidade que os donos de negócios têm de abastecerem as suas empresas, esses empreendedores podem assinar contratos de abastecimento com empresas privadas (criadas por outros jogadores). Se a maioria das empresas do setor terciário estiverem pagando um valor baixo pelos produtos procurados, muito provavelmente o motivo seja porque elas já assinaram um contrato com uma dessas empresas de logística e, portanto, não precisam depender de caminhoneiros independentes para o abastecimento. Essas empresas de logística ficam responsáveis por não deixarem as empresas contratantes ficarem sem mercadoria no estoque. Portanto, elas utilizam os caminhoneiros empregados para providenciarem os produtos necessários. Além de ser um caminhoneiro por conta própria (independente), os jogadores também têm a chance de procurar emprego em uma dessas empresas, garantindo uma renda fixa e segurança criando a chance de aprofundar o roleplay civil do personagem. Caso o jogador tenha interesse em ser contratado por uma empresa do setor, ele(a) pode consultar a lista de empresas disponíveis no fórum do Advanced Roleplay e procurar uma companhia que seja do segmento de transporte. Após achar a empresa, entre em contato com os responsáveis (via fórum ou discord) para receber mais instruções sobre como prosseguir com o roleplay. 
 
 Além das empresas, existem os sindicatos que englobam diversos trabalhadores de diferentes segmentos e, entre eles, os caminhoneiros. Os Teamsters, um dos maiores sindicatos dos Estados Unidos, por exemplo, já foram, e são, constantemente, reproduzidos dentro do servidor. Os sindicatos oferecem diferentes vantagens aos seus membros, que podem incluir: canal de segurança privada, veículos reserva, financiamento de caminhões, empréstimos, aposentadoria, plano de saúde e ofertas de contrato. Porém, esses benefícios variam de acordo com o sindicato e a sua gestão. É uma ótima forma de aprofundar o roleplay, assim como é uma oportunidade de interagir com outros jogadores. Lembre-se; no cenário interpretativo, é importante buscar meios de aprofundar o personagem. Empresas e Sindicatos englobam boa parte dos caminhoneiros estadunidenses. Os Teamsters, por exemplo, contam com mais de um milhão e trezentos mil membros, de acordo com o levantamento feito em 2014. É importante que o jogador procure meios de diferenciar o roleplay, fugindo do senso comum.
+
+> Créditos: Schmidt, Pecci, Thiago Guimarães.
