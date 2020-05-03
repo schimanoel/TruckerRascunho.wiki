@@ -236,89 +236,73 @@ Além das empresas, existem os sindicatos que englobam diversos trabalhadores de
 
 ### Veículos
 
-* Picador
+* __Picador__
   * Possui 2 slots de caixas.
   * Disponível para uso a partir do rank Courier Trainee (1).
   * Pode transportar caixas de madeira.
-
-* Sadler
+* __Sadler__
   * Possui 2 slots de caixas.
   * Disponível para uso a partir do rank Courier Trainee (1).
   * Pode transportar caixas de madeira.
-
-* Sadler (Shit)
+* __Sadler (Shit)__
   * Possui 2 slots de caixas.
   * Disponível para uso a partir do rank Courier Trainee (1).
   * Pode transportar caixas de madeira.
-
-* Bobcat
+* __Bobcat__
   * Possui 3 slots de caixas.
   * Disponível para uso a partir do rank Courier Trainee (1).
   * Pode transportar caixas de madeira.
-
-* Walton
+* __Walton__
   * Possui 4 slots de caixas.
   * Disponível para uso a partir do rank Courier Trainee (1).
   * Pode transportar caixas de madeira.
-
-* Yosemite
+* __Yosemite__
   * Possui 6 slots de caixas.
   * Disponível para uso a partir do rank Courier Trainee (1).
   * Pode transportar caixas de madeira.
   * Pode transportar 1 pallet de tijolos.
-
-* Pony
+* __Pony__
   * Possui 10 slots de caixas.
   * Disponível para uso a partir do rank Courier (2).
   * Pode transportar caixas de madeira.
-
-* Topfun (RC Van)
+* __Topfun (RC Van)__
   * Possui 10 slots de caixas.
   * Disponível para uso a partir do rank Courier (2).
   * Pode transportar caixas de madeira.
-
-* Burrito
+* __Burrito__
   * Possui 10 slots de caixas.
   * Disponível para uso a partir do rank Courier (2).
   * Pode transportar caixas de madeira.
-
-* Rumpo
+* __Rumpo__
   * Possui 12 slots de caixas.
   * Disponível para uso a partir do rank Professional Courier (3).
   * Pode transportar caixas de madeira.
-
-* Boxville
+* __Boxville__
   * Possui 12 slots de caixas.
   * Disponível para uso a partir do rank Professional Courier (3).
   * Pode transportar caixas de madeira.
-
-* Benson
+* __Benson__
   * Possui 16 slots de caixas.
   * Disponível para uso a partir do rank Trucker Trainee (4).
   * Pode transportar caixas de madeira.
-
-* Mule
+* __Mule__
   * Possui 18 slots de caixas.
   * Disponível para uso a partir do rank Trucker Trainee (4).
   * Pode transportar caixas de madeira.
-
-* Packer
+* __Packer__
   * Não possui slots para caixas.
   * Disponível para uso a partir do rank Trucker Trainee (4).
   * Pode transportar duas cargas de veículos.
-
-* Securicar
+* __Securicar__
   * Possui 16 slots.
   * Disponível para uso a partir do rank Trucker Trainee (4).
   * Pode transportar caixas de armas.
   * Pode transportar caixas de moedas.
-
-* Yankee
+* __Yankee__
   * Possui 24 slots de caixas.
   * Disponível para uso a partir do rank Trucker (5).
   * Pode transportar caixas de madeira.
-
-* Flatbed
+* __Flatbed__
   * Possui 16 slots de caixas.
   * Disponível para uso a partir do rank Trucker (5).
   * Pode transportar caixas de madeira.
@@ -333,17 +317,17 @@ Além das empresas, existem os sindicatos que englobam diversos trabalhadores de
   * Disponível para uso a partir do rank Professional Trucker (6).
   * Necessita de um Linerunner, Roadtrain ou Tanker para ser usado.
   * Pode transportar caixas de madeira.
-* Article Trailer 2
+* __Article Trailer 2__
   * Disponível para uso a partir do rank Professional Trucker (6).
   * Necessita de um Linerunner, Roadtrain ou Tanker para ser usado.
   * Pode transportar até 20 toneladas de cereal.
   * Pode transportar até 20 toneladas de agregado.
-* Article Trailer 3
+* __Article Trailer 3__
   * Possui 36 slots de caixas.
   * Disponível para uso a partir do rank Professional Trucker (6).
   * Necessita de um Linerunner, Roadtrain ou Tanker para ser usado.
   * Pode transportar caixas de madeira.
-* Petrol Tanker
+* __Petrol Tanker__
   * Possui 100 slots. (máximo: 100 galões)
   * Disponível para uso a partir do rank Professional Trucker (6).
   * Necessita de um Linerunner, Roadtrain ou Tanker para ser usado.
