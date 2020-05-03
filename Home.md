@@ -39,7 +39,9 @@
   * [/precocarga](https://github.com/schimanoel/TruckerRascunho/wiki#precocarga-pre%C3%A7o-tipo-quantidade-de-caixasgal%C3%B5es)
 * [Dicas de Roleplay Trucker](https://github.com/schimanoel/TruckerRascunho/wiki#dicas-de-roleplay-trucker)
 * [Empresas e Sindicatos](https://github.com/schimanoel/TruckerRascunho/wiki#empresas-e-sindicatos)
-* [Lista de Veículos](https://github.com/schimanoel/TruckerRascunho/wiki#lista-de-veículos)
+* [Lista de Veículos](https://github.com/schimanoel/TruckerRascunho/wiki#lista-de-ve%C3%ADculos-e-trailers)
+  * [Veículos](https://github.com/schimanoel/TruckerRascunho/wiki#ve%C3%ADculos)
+  * [Trailers](https://github.com/schimanoel/TruckerRascunho/wiki#trailers)
 <p align="center"><img src="https://i.imgur.com/LLJcSJx.png width="500" height="220"></p>
 
 ## Introdução
@@ -326,7 +328,7 @@ Além das empresas, existem os sindicatos que englobam diversos trabalhadores de
 
 ### Trailers
  
-* Article Trailer 1
+* __Article Trailer 1__
   * Possui 36 slots de caixas.
   * Disponível para uso a partir do rank Professional Trucker (6).
   * Necessita de um Linerunner, Roadtrain ou Tanker para ser usado.
