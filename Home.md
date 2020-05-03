@@ -39,6 +39,7 @@
   * [/precocarga](https://github.com/schimanoel/TruckerRascunho/wiki#precocarga-pre%C3%A7o-tipo-quantidade-de-caixasgal%C3%B5es)
 * [Dicas de Roleplay Trucker](https://github.com/schimanoel/TruckerRascunho/wiki#dicas-de-roleplay-trucker)
 * [Empresas e Sindicatos](https://github.com/schimanoel/TruckerRascunho/wiki#empresas-e-sindicatos)
+* [Lista de Veículos](https://github.com/schimanoel/TruckerRascunho/wiki#lista-de-veículos)
 <p align="center"><img src="https://i.imgur.com/LLJcSJx.png width="500" height="220"></p>
 
 ## Introdução
@@ -228,5 +229,121 @@ Além disso, lembre-se que o seu personagem não é um robô! Você deve interpr
 No servidor (já existiram e existirão) diversas empresas no setor de transportes, que englobam os caminhoneiros. Devido à necessidade que os donos de negócios têm de abastecerem as suas empresas, esses empreendedores podem assinar contratos de abastecimento com empresas privadas (criadas por outros jogadores). Se a maioria das empresas do setor terciário estiverem pagando um valor baixo pelos produtos procurados, muito provavelmente o motivo seja porque elas já assinaram um contrato com uma dessas empresas de logística e, portanto, não precisam depender de caminhoneiros independentes para o abastecimento. Essas empresas de logística ficam responsáveis por não deixarem as empresas contratantes ficarem sem mercadoria no estoque. Portanto, elas utilizam os caminhoneiros empregados para providenciarem os produtos necessários. Além de ser um caminhoneiro por conta própria (independente), os jogadores também têm a chance de procurar emprego em uma dessas empresas, garantindo uma renda fixa e segurança criando a chance de aprofundar o roleplay civil do personagem. Caso o jogador tenha interesse em ser contratado por uma empresa do setor, ele(a) pode consultar a lista de empresas disponíveis no fórum do Advanced Roleplay e procurar uma companhia que seja do segmento de transporte. Após achar a empresa, entre em contato com os responsáveis (via fórum ou discord) para receber mais instruções sobre como prosseguir com o roleplay. 
 
 Além das empresas, existem os sindicatos que englobam diversos trabalhadores de diferentes segmentos e, entre eles, os caminhoneiros. Os Teamsters, um dos maiores sindicatos dos Estados Unidos, por exemplo, já foram, e são, constantemente, reproduzidos dentro do servidor. Os sindicatos oferecem diferentes vantagens aos seus membros, que podem incluir: canal de segurança privada, veículos reserva, financiamento de caminhões, empréstimos, aposentadoria, plano de saúde e ofertas de contrato. Porém, esses benefícios variam de acordo com o sindicato e a sua gestão. É uma ótima forma de aprofundar o roleplay, assim como é uma oportunidade de interagir com outros jogadores. Lembre-se; no cenário interpretativo, é importante buscar meios de aprofundar o personagem. Empresas e Sindicatos englobam boa parte dos caminhoneiros estadunidenses. Os Teamsters, por exemplo, contam com mais de um milhão e trezentos mil membros, de acordo com o levantamento feito em 2014. É importante que o jogador procure meios de diferenciar o roleplay, fugindo do senso comum.
+
+## Lista de Caminhões
+
+* Picador
+  * Possui 2 slots de caixas.
+  * Disponível para uso a partir do rank Courier Trainee (1).
+  * Pode transportar caixas de madeira.
+
+* Sadler
+  * Possui 2 slots de caixas.
+  * Disponível para uso a partir do rank Courier Trainee (1).
+  * Pode transportar caixas de madeira.
+
+* Sadler (Shit)
+  * Possui 2 slots de caixas.
+  * Disponível para uso a partir do rank Courier Trainee (1).
+  * Pode transportar caixas de madeira.
+
+* Bobcat
+  * Possui 3 slots de caixas.
+  * Disponível para uso a partir do rank Courier Trainee (1).
+  * Pode transportar caixas de madeira.
+
+* Walton
+  * Possui 4 slots de caixas.
+  * Disponível para uso a partir do rank Courier Trainee (1).
+  * Pode transportar caixas de madeira.
+
+* Yosemite
+  * Possui 6 slots de caixas.
+  * Disponível para uso a partir do rank Courier Trainee (1).
+  * Pode transportar caixas de madeira.
+  * Pode transportar 1 pallet de tijolos.
+
+* Pony
+  * Possui 10 slots de caixas.
+  * Disponível para uso a partir do rank Courier (2).
+  * Pode transportar caixas de madeira.
+
+* Topfun (RC Van)
+  * Possui 10 slots de caixas.
+  * Disponível para uso a partir do rank Courier (2).
+  * Pode transportar caixas de madeira.
+
+* Burrito
+  * Possui 10 slots de caixas.
+  * Disponível para uso a partir do rank Courier (2).
+  * Pode transportar caixas de madeira.
+
+* Rumpo
+  * Possui 12 slots de caixas.
+  * Disponível para uso a partir do rank Professional Courier (3).
+  * Pode transportar caixas de madeira.
+
+* Boxville
+  * Possui 12 slots de caixas.
+  * Disponível para uso a partir do rank Professional Courier (3).
+  * Pode transportar caixas de madeira.
+
+* Benson
+  * Possui 16 slots de caixas.
+  * Disponível para uso a partir do rank Trucker Trainee (4).
+  * Pode transportar caixas de madeira.
+
+* Mule
+  * Possui 18 slots de caixas.
+  * Disponível para uso a partir do rank Trucker Trainee (4).
+  * Pode transportar caixas de madeira.
+
+* Packer
+  * Não possui slots para caixas.
+  * Disponível para uso a partir do rank Trucker Trainee (4).
+  * Pode transportar duas cargas de veículos.
+
+* Securicar
+  * Possui 16 slots.
+  * Disponível para uso a partir do rank Trucker Trainee (4).
+  * Pode transportar caixas de armas.
+  * Pode transportar caixas de moedas.
+
+* Yankee
+  * Possui 24 slots de caixas.
+  * Disponível para uso a partir do rank Trucker (5).
+  * Pode transportar caixas de madeira.
+
+* Flatbed
+  * Possui 16 slots de caixas.
+  * Disponível para uso a partir do rank Trucker (5).
+  * Pode transportar caixas de madeira.
+  * Pode transportar sucata.
+  * Pode transportar até 4 toneladas de cereal.
+  * Pode transportar até 4 toneladas de agregado.
+
+### Trailers
+ 
+* Article Trailer 1
+  * Possui 36 slots de caixas.
+  * Disponível para uso a partir do rank Professional Trucker (6).
+  * Necessita de um Linerunner, Roadtrain ou Tanker para ser usado.
+  * Pode transportar caixas de madeira.
+* Article Trailer 2
+  * Disponível para uso a partir do rank Professional Trucker (6).
+  * Necessita de um Linerunner, Roadtrain ou Tanker para ser usado.
+  * Pode transportar até 20 toneladas de cereal.
+  * Pode transportar até 20 toneladas de agregado.
+* Article Trailer 3
+  * Possui 36 slots de caixas.
+  * Disponível para uso a partir do rank Professional Trucker (6).
+  * Necessita de um Linerunner, Roadtrain ou Tanker para ser usado.
+  * Pode transportar caixas de madeira.
+* Petrol Tanker
+  * Possui 100 slots. (máximo: 100 galões)
+  * Disponível para uso a partir do rank Professional Trucker (6).
+  * Necessita de um Linerunner, Roadtrain ou Tanker para ser usado.
+  * Pode transportar leite.
+  * Pode transportar combustível.
 
 > Créditos: Schmidt, Pecci, Thiago Guimarães.
