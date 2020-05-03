@@ -230,7 +230,9 @@ No servidor (já existiram e existirão) diversas empresas no setor de transport
 
 Além das empresas, existem os sindicatos que englobam diversos trabalhadores de diferentes segmentos e, entre eles, os caminhoneiros. Os Teamsters, um dos maiores sindicatos dos Estados Unidos, por exemplo, já foram, e são, constantemente, reproduzidos dentro do servidor. Os sindicatos oferecem diferentes vantagens aos seus membros, que podem incluir: canal de segurança privada, veículos reserva, financiamento de caminhões, empréstimos, aposentadoria, plano de saúde e ofertas de contrato. Porém, esses benefícios variam de acordo com o sindicato e a sua gestão. É uma ótima forma de aprofundar o roleplay, assim como é uma oportunidade de interagir com outros jogadores. Lembre-se; no cenário interpretativo, é importante buscar meios de aprofundar o personagem. Empresas e Sindicatos englobam boa parte dos caminhoneiros estadunidenses. Os Teamsters, por exemplo, contam com mais de um milhão e trezentos mil membros, de acordo com o levantamento feito em 2014. É importante que o jogador procure meios de diferenciar o roleplay, fugindo do senso comum.
 
-## Lista de Caminhões
+## Lista de Veículos e Trailers
+
+### Veículos
 
 * Picador
   * Possui 2 slots de caixas.
